@@ -4,6 +4,8 @@ Follow these steps : [here](https://github.com/reactiflux/discord-irc/wiki/Creat
 
 Thanks to the *reactiflux* community for writing these rules.
 
+Once everything is done, don't forget to copy your discord token, and to paste it in the `.env` file.
+
 # Build docker image 
 
 ```bash
